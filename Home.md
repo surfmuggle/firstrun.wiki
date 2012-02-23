@@ -6,4 +6,4 @@ A place to post links to examples of and disussions about Knockoutjs and the med
 * Knockout examples
 * [Knockout Shopping cart](http://jsfiddle.net/PESyr/19/)
 * [Knockout dynamic templates](http://jsfiddle.net/hy4RP/28/) and link to others examples
-* [Knockout setting css](http://jsfiddle.net/BPmUx/9/)
+* [Knockout setting css](http://jsfiddle.net/BPmUx/14/)
