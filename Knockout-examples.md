@@ -1,5 +1,7 @@
 The following examples are based on the excellent [blog entries at knockmeout.net](http://www.knockmeout.net/2011/08/all-of-knockoutjscom-live-samples-in.html) from Ryan Niemeyer.  
 
+### Base Examples 
+* [Passing values](http://jsfiddle.net/NkqmK/29/)
 ### Detailed examples
 * [Contacts Editor](http://jsfiddle.net/rniemeyer/gZC5k/)
 
