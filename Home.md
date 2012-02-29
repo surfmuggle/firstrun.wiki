@@ -7,4 +7,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [Knockout Shopping cart](http://jsfiddle.net/PESyr/19/)
 * [Knockout dynamic templates](http://jsfiddle.net/hy4RP/28/) and link to others examples
 * [Knockout setting css](http://jsfiddle.net/BPmUx/14/)
-* [Bootstrap dropdown as splitbutton and form tag inside menu](http://jsfiddle.net/EtEPJ/4/)
+* [Bootstrap dropdown as splitbutton and form tag inside menu](http://jsfiddle.net/EtEPJ/6/)
