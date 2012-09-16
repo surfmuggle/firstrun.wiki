@@ -8,3 +8,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [Knockout dynamic templates](http://jsfiddle.net/hy4RP/28/) and link to others examples
 * [Knockout setting css](http://jsfiddle.net/BPmUx/14/)
 * [Bootstrap dropdown as splitbutton and form tag inside menu](http://jsfiddle.net/EtEPJ/6/)
+* [Adding and removing a textarea on click - not 100% working](http://jsfiddle.net/bSNbq/8/show/)
