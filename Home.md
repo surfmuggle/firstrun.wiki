@@ -9,3 +9,6 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [Knockout setting css](http://jsfiddle.net/BPmUx/14/)
 * [Bootstrap dropdown as splitbutton and form tag inside menu](http://jsfiddle.net/EtEPJ/6/)
 * [Adding and removing a textarea on click - not 100% working](http://jsfiddle.net/bSNbq/8/show/) you have to click two times on the second last paragraph.
+
+##Links
+* [iwantaneff.in has lots of nice plugins and demos](http://iwantaneff.in/repo/)
