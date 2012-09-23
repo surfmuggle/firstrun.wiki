@@ -12,3 +12,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 
 ##Links
 * [iwantaneff.in has lots of nice plugins and demos](http://iwantaneff.in/repo/)
+* [Using Combobox from Telerik Kendo and custom template](http://jsfiddle.net/nDS3S/16/)
