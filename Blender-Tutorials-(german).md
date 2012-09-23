@@ -1,4 +1,4 @@
-I found that some blender are skipping the basic to fast. I found a german blender tutorials that is organized and presents the basic steps in the right tempo
+I found that some blender tutorials are skipping the basic too fast. I found a german blender tutorials that is very organized and presents the basic steps in the right speed
 
 ## Modelling Basics
 
