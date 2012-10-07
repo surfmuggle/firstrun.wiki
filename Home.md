@@ -18,4 +18,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 ### Misc links to read - loosely related to stackoverflow.com
 * [Dapper](http://code.google.com/p/dapper-dot-net/) and other [Stackoverflow open source projects](http://blog.stackoverflow.com/2012/02/stack-exchange-open-source-projects/)
 * [Service Stack Examples](https://github.com/ServiceStack/ServiceStack.Examples/)
-* [Service Stack Performance](http://www.servicestack.net/overview.htm), [Performance Table](http://www.servicestack.net/benchmarks/NorthwindDatabaseRowsSerialization.1000000-times.2010-02-06.html), [Service Stack Architecutre](https://github.com/ServiceStack/ServiceStack/wiki/Architecture-overview)
+* [Service Stack Performance](http://www.servicestack.net/overview.htm), [Performance Table](http://www.servicestack.net/benchmarks/NorthwindDatabaseRowsSerialization.1000000-times.2010-02-06.html) and a second [Json serialization test](http://theburningmonk.com/2011/08/performance-test-json-serializers/), [Service Stack Architecutre](https://github.com/ServiceStack/ServiceStack/wiki/Architecture-overview)
