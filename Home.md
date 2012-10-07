@@ -16,6 +16,6 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [Chosen is a JavaScript plugin that makes long, unwieldy select boxes much more user-friendly](http://harvesthq.github.com/chosen/)
 
 ### Misc links to read - loosely related to stackoverflow.com
-* [Dapper](http://code.google.com/p/dapper-dot-net/)
+* [Dapper](http://code.google.com/p/dapper-dot-net/) and other [Stackoverflow open source projects](http://blog.stackoverflow.com/2012/02/stack-exchange-open-source-projects/)
 * [Service Stack Examples](https://github.com/ServiceStack/ServiceStack.Examples/)
 * [Service Stack Performance](http://www.servicestack.net/overview.htm), [Performance Table](http://www.servicestack.net/benchmarks/NorthwindDatabaseRowsSerialization.1000000-times.2010-02-06.html), [Service Stack Architecutre](https://github.com/ServiceStack/ServiceStack/wiki/Architecture-overview)
