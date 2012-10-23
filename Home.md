@@ -22,3 +22,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [Service Stack Performance](http://www.servicestack.net/overview.htm), [Performance Table](http://www.servicestack.net/benchmarks/NorthwindDatabaseRowsSerialization.1000000-times.2010-02-06.html) and a second [Json serialization test](http://theburningmonk.com/2011/08/performance-test-json-serializers/), [Service Stack Architecutre](https://github.com/ServiceStack/ServiceStack/wiki/Architecture-overview)
 * [Secure Asp.Net (outdated entry)](http://msdn.microsoft.com/en-us/library/ff649255.aspx)
 * [SQL Connection encrypted](http://stackoverflow.com/questions/3674160/using-encrypt-yes-in-a-sql-server-connection-string-provider-ssl-provider)
+* [SQL Server 2008R2 Encryption](http://msdn.microsoft.com/en-us/library/ms131691(v=sql.105).aspx)
