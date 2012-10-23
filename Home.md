@@ -27,4 +27,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 
 ### WebGL / 3d demo
 * [3d viewer](http://www.chromeexperiments.com/detail/3dfileio/?f=webgl)
-* [Company 3d viewer](https://www.teamplatform.com/)
+* [3d demo](http://3dfile.io/)  from [Company 3d viewer](https://www.teamplatform.com/)
