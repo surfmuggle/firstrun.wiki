@@ -23,3 +23,4 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [Secure Asp.Net (outdated entry)](http://msdn.microsoft.com/en-us/library/ff649255.aspx)
 * [SQL Connection encrypted](http://stackoverflow.com/questions/3674160/using-encrypt-yes-in-a-sql-server-connection-string-provider-ssl-provider)
 * [SQL Server 2012 Encryption](http://msdn.microsoft.com/en-us/library/ms131691)
+* [network-security-protocols-ipsec-vs-tlsssl](http://www.k2esec.com/secure-communications/network-security-protocols-ipsec-vs-tlsssl-vs-ssh-part-ii)
