@@ -5,11 +5,11 @@ A place to post links to examples of and disussions about web and app.
 ## Entries from 2018
 
 ### Links on Dart and code
- * Flutter & Web - Unite your code and your teams (DartConf 2018)
- ** Hey let us unite [Web + Android + iOS](https://medium.com/@john.p.ryan4/sharing-code-on-ios-android-and-web-85e8ed7dfccd) about the switch to dart for web and mobile (flutter)
- ** http://apptree.cloud/blog/ more on their company blog
- ** http://misko.hevery.com/2008/11/11/clean-code-talks-dependency-injection/
- * [Nomnom-App: Let's live code in Flutter](https://www.youtube.com/watch?v=iflV0D0d1zQ&index=3&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5)   (DartConf 2018)
+Flutter & Web - Unite your code and your teams (DartConf 2018)
+ * Hey let us unite [Web + Android + iOS](https://medium.com/@john.p.ryan4/sharing-code-on-ios-android-and-web-85e8ed7dfccd) about the switch to dart for web and mobile (flutter)
+ * http://apptree.cloud/blog/ more on their company blog
+ * http://misko.hevery.com/2008/11/11/clean-code-talks-dependency-injection/
+[Nomnom-App: Let's live code in Flutter](https://www.youtube.com/watch?v=iflV0D0d1zQ&index=3&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5)   (DartConf 2018)
  ** Code of the tinder for restaurant app that was demoed in the video: [nomnom app on github](https://github.com/mjohnsullivan/nomnom)
 
 
