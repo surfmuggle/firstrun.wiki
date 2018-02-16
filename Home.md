@@ -1,6 +1,18 @@
 Welcome to my learning steps!
 
-A place to post links to examples of and disussions about Knockoutjs, bootstrap and the medialize jQuery-contextMenu.
+A place to post links to examples of and disussions about dart, flutter, Knockoutjs, bootstrap and the medialize jQuery-contextMenu.
+
+# Entries from 2018
+
+## Links on Dart and code
+ * Flutter & Web - Unite your code and your teams (DartConf 2018)
+ ** http://apptree.cloud/blog/ about the switch to dart for web and mobile (flutter)
+ ** http://misko.hevery.com/2008/11/11/clean-code-talks-dependency-injection/
+ * Let's live code in Flutter (DartConf 2018)
+ ** Code of the tinder for restaurant app that was demoed in the video: [nomnom app on github](https://github.com/mjohnsullivan/nomnom)
+
+
+## Entries from 2014
 
 * [Splitbutton-Example](http://jsfiddle.net/SF8LN/25/) by using  [medialize context menu](http://medialize.github.com/jQuery-contextMenu/demo.html). For some background see the [related discussion](https://github.com/medialize/jQuery-contextMenu/pull/17#issuecomment-3222934)
 * Knockout examples
@@ -25,6 +37,15 @@ A place to post links to examples of and disussions about Knockoutjs, bootstrap 
 * [SQL Server 2012 Encryption](http://msdn.microsoft.com/en-us/library/ms131691)
 * [network-security-protocols-ipsec-vs-tlsssl](http://www.k2esec.com/secure-communications/network-security-protocols-ipsec-vs-tlsssl-vs-ssh-part-ii)
 
+
+
 ### WebGL / 3d demo
 * [3d viewer](http://www.chromeexperiments.com/detail/3dfileio/?f=webgl)
 * [3d demo](http://3dfile.io/)  from [Company 3d viewer](https://www.teamplatform.com/)
+
+# HTML Notes
+
+## Accessibility
+
+ 1. button: [just use button](https://www.youtube.com/watch?v=CZGqnp06DnI&list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g&index=26) because tabindex, disabled, focus, synthetic click (space, enter), inert polyfill 
+ 2.  
