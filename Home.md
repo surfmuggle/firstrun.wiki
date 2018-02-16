@@ -12,7 +12,8 @@ Flutter & Web - Unite your code and your teams (DartConf 2018)
 
 
 [Nomnom-App: Let's live code in Flutter](https://www.youtube.com/watch?v=iflV0D0d1zQ&index=3&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5)   (DartConf 2018)
- ** Code of the tinder for restaurant app that was demoed in the video: [nomnom app on github](https://github.com/mjohnsullivan/nomnom)
+
+ * Code of the tinder for restaurant app that was demoed in the video: [nomnom app on github](https://github.com/mjohnsullivan/nomnom)
 
 
 ## Entries from 2012
