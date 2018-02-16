@@ -1,10 +1,10 @@
 Welcome to my learning steps!
 
-A place to post links to examples of and disussions about dart, flutter, Knockoutjs, bootstrap and the medialize jQuery-contextMenu.
+A place to post links to examples of and disussions about web and app.
 
-# Entries from 2018
+## Entries from 2018
 
-## Links on Dart and code
+### Links on Dart and code
  * Flutter & Web - Unite your code and your teams (DartConf 2018)
  ** http://apptree.cloud/blog/ about the switch to dart for web and mobile (flutter)
  ** http://misko.hevery.com/2008/11/11/clean-code-talks-dependency-injection/
@@ -12,7 +12,7 @@ A place to post links to examples of and disussions about dart, flutter, Knockou
  ** Code of the tinder for restaurant app that was demoed in the video: [nomnom app on github](https://github.com/mjohnsullivan/nomnom)
 
 
-## Entries from 2014
+## Entries from 2012
 
 * [Splitbutton-Example](http://jsfiddle.net/SF8LN/25/) by using  [medialize context menu](http://medialize.github.com/jQuery-contextMenu/demo.html). For some background see the [related discussion](https://github.com/medialize/jQuery-contextMenu/pull/17#issuecomment-3222934)
 * Knockout examples
