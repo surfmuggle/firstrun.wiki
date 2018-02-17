@@ -10,6 +10,13 @@ Flutter & Web - Unite your code and your teams (DartConf 2018)
  * http://apptree.cloud/blog/ more on their company blog
  * http://misko.hevery.com/2008/11/11/clean-code-talks-dependency-injection/
 
+[Five API Usability Lessons from Flutter](https://www.youtube.com/watch?v=rXiWXWV1Ht4&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5&index=24) (DartConf 2018)
+For a good UX using an API you have 3 ingredients: the api, the tooling and the documentation
+ * Reduce context switching: provide information inside the IDE (source code with examples)
+ * Speak your user language: use names that have meaning: ListView instead of Block
+ * Help build mental model: for example visualize the conceptual model (Animation-Api illustrated with recorder-buttons and a graph)
+ * Enable programming by example
+ * Promote recognition rather than recall: `Colors c = Colors.green[400]` requires recall, using `Colors c = Colors.green.shade400` is easier to recognize and enables autocomplete, an IDE can augment this with a preview of the color.
 
 [Nomnom-App: Let's live code in Flutter](https://www.youtube.com/watch?v=iflV0D0d1zQ&index=3&list=PLOU2XLYxmsIIJr3vjxggY7yGcGO7i9BK5)   (DartConf 2018)
 
