@@ -9,7 +9,7 @@ Followed by another paragraph and a list:
 * Custom global data
 * Date display formatting
 
-![sample project](sample-project.png)
+![sample project](https://raw.githubusercontent.com/remotesynth/Static-Site-Samples/master/sample-project.png)
 
 ##Assumptions
 
