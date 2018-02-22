@@ -2,15 +2,14 @@
 
 > This was taken from https://github.com/remotesynth/Static-Site-Samples to see if i can reproduce render errors.
 
-This is a paragraph.
+This markdown reproduces an error in rendering: 
 
-Followed by another paragraph and a list:
-
-* Custom global data
-* Date display formatting
+* a list
+* followed immediatley by an image
+* followed by 
 
 ![sample project](https://raw.githubusercontent.com/remotesynth/Static-Site-Samples/master/sample-project.png)
 
-##Assumptions
+## Level-2-Headline after image is not rendered as headline
 
-The headlines below is broken due to an image directly following a list. 
+The headlines above is broken i assume due to the fact that an image is directly following a list. 
