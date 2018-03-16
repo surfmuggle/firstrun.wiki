@@ -4,6 +4,10 @@ A place to post links to examples of and disussions about web and app.
 
 ## Entries from 2018
 
+### On CSS 
+
+ * Adam Detrick [Write less css](https://www.youtube.com/watch?v=y2j6r5V67bY)  talks at Coding Techt about using utility classes to reduce the amount of css. He mentions the [css-specifity calculator](https://specificity.keegan.st),  I. Grigorik [deciphering the critical rendering path](https://calendar.perfplanet.com/2012/deciphering-the-critical-rendering-path/) from 2012, recommends to read [Content & Display Patterns with Expressive CSS](http://johnpolacek.com/content-display-patterns/) by John Polacek (2016-03) and [Bridging the gap between developers and designers](https://www.youtube.com/watch?v=ciG-A_1FyVg) from Kaelig Deloumeau-Prigent@dotcss 2014, mentions [style dictionary](https://amzn.github.io/style-dictionary/#/) a css build tool to document from source 
+
 ### Links on Dart and code
 Flutter & Web - Unite your code and your teams (DartConf 2018)
  * Hey let us unite [Web + Android + iOS](https://medium.com/@john.p.ryan4/sharing-code-on-ios-android-and-web-85e8ed7dfccd) about the switch to dart for web and mobile (flutter)
