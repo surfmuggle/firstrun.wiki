@@ -4,6 +4,11 @@ A place to post links to examples of and disussions about web and app.
 
 ## Entries from 2018
 
+### CMS Links
+
+ * [21 java based content management systems](https://dzone.com/articles/top-21-java-based-content)
+
+
 ### On CSS 
 
  * Adam Detrick [Write less css](https://www.youtube.com/watch?v=y2j6r5V67bY)  talks at Coding Techt about using utility classes to reduce the amount of css. He mentions the [css-specifity calculator](https://specificity.keegan.st),  I. Grigorik [deciphering the critical rendering path](https://calendar.perfplanet.com/2012/deciphering-the-critical-rendering-path/) from 2012, recommends to read [Content & Display Patterns with Expressive CSS](http://johnpolacek.com/content-display-patterns/) by John Polacek (2016-03) and [Bridging the gap between developers and designers](https://www.youtube.com/watch?v=ciG-A_1FyVg) from Kaelig Deloumeau-Prigent@dotcss 2014, mentions [style dictionary](https://amzn.github.io/style-dictionary/#/) a css build tool to document from source 
@@ -43,7 +48,7 @@ For a good UX using an API you have 3 ingredients: the api, the tooling and the 
 * [Chosen is a JavaScript plugin that makes long, unwieldy select boxes much more user-friendly](http://harvesthq.github.com/chosen/)
 * [http://www.toptensoftware.com/markdowndeep/implementation](Markdowndeep - WinForms with unit test to handle markdown)
 
-### Misc links to read - loosely related to stackoverflow.com
+### Misc links to read 
 * [Dapper](http://code.google.com/p/dapper-dot-net/) and other [Stackoverflow open source projects](http://blog.stackoverflow.com/2012/02/stack-exchange-open-source-projects/)
 * [Service Stack Examples](https://github.com/ServiceStack/ServiceStack.Examples/)
 * [Service Stack Performance](http://www.servicestack.net/overview.htm), [Performance Table](http://www.servicestack.net/benchmarks/NorthwindDatabaseRowsSerialization.1000000-times.2010-02-06.html) and a second [Json serialization test](http://theburningmonk.com/2011/08/performance-test-json-serializers/), [Service Stack Architecutre](https://github.com/ServiceStack/ServiceStack/wiki/Architecture-overview)
@@ -51,7 +56,7 @@ For a good UX using an API you have 3 ingredients: the api, the tooling and the 
 * [SQL Connection encrypted](http://stackoverflow.com/questions/3674160/using-encrypt-yes-in-a-sql-server-connection-string-provider-ssl-provider)
 * [SQL Server 2012 Encryption](http://msdn.microsoft.com/en-us/library/ms131691)
 * [network-security-protocols-ipsec-vs-tlsssl](http://www.k2esec.com/secure-communications/network-security-protocols-ipsec-vs-tlsssl-vs-ssh-part-ii)
-
+* [Pet Store 2.0 Introduction](http://www.oracle.com/technetwork/articles/javaee/index-140246.html) and [download Pet Store 2.0](http://www.oracle.com/technetwork/java/index-136650.html) 
 
 
 ### WebGL / 3d demo
