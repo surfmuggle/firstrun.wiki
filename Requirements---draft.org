@@ -1,0 +1,25 @@
+
+** List of features
+
+|Feature|Description|req|
+|---+---+-----|
+|User role management | | must |
+|Analytics   | | open |
+|A/B testing | | open | 
+|Ability to edit page url| | must |
+|Page meta data like Open Graph   | | open |
+|Site xml-map    | | open |
+|SEO check with suggestions   | | open |
+|Serve downloadable files after signing up    | | open |
+|Embedded videos   | | open | 
+|Personalizations based on visits   | | open |
+|Schedule content releases    | | open |
+|Search functions in site    | | open |
+|Create forms    | | open |
+|Automatically show related blogs    | | open |
+|Change page & menu structure    | | open |
+|Inline content editing (nice to have)    | | open |
+|Review content changes    | | open |
+|Rollback content changes    | | open |
+|Support multiple languages for content    | | open |
+
