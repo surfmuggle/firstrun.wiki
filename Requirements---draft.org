@@ -23,3 +23,4 @@
 |Rollback content changes    | | open |
 |Support multiple languages for content    | | open |
 
+https://handsontable.com/blog/articles/2017/8/11-best-rich-text-editors
