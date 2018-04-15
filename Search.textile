@@ -8,7 +8,7 @@ h2. Search
  #* Kibana an analytics and visualisation platform 
  # Apache Solr
 
-h2 Other libraries worth looking into
+h2. Other libraries worth looking into
 
 *A content repository* is a hierarchical content store with support for structured and unstructured content, full text search, versioning, transactions, observation, and more.
 
