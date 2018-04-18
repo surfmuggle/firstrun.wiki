@@ -1,2 +1,2 @@
 1. [Home](Home)
-   1. [Search](/wiki/Search)
+   1. [Search](/Search)
