@@ -1,1 +1,2 @@
-This is the text for the new page "_Sidebar"
+Home
+ Search
