@@ -4,6 +4,8 @@ A brief overview of certain systems
 |[[https://github.com/ponzu-cms/ponzu][ponzu cms]]|3.7k|Go|headless cms|
 |[[https://github.com/gohugoio/hugo][HUGO]]|3.7k|Go|static site gen|
 |[[https://github.com/umbraco/Umbraco-CMS][Umbraco-CMS]]|2k|C#|cms|
+|[[https://github.com/django/django][django]]|33.4k|Python|Web framework|
+|[[https://github.com/divio/django-cms][django-cms]]|5.7k|Python|CMS|
 
 
 
