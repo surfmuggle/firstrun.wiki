@@ -1,9 +1,9 @@
 A brief overview of certain systems
 
 |System|Link|Stars|Language|
-|headless cms|[[https://github.com/ponzu-cms/ponzu][ponzu cms]|3.7k|Go|
-|static site gen|[[https://github.com/gohugoio/hugo][HUGO]|3.7k|Go|
-|cms|[[https://github.com/umbraco/Umbraco-CMS][Umbraco-CMS]|2k|C#|
+|headless cms|[[https://github.com/ponzu-cms/ponzu][ponzu cms]]|3.7k|Go|
+|static site gen|[[https://github.com/gohugoio/hugo][HUGO]]|3.7k|Go|
+|cms|[[https://github.com/umbraco/Umbraco-CMS][Umbraco-CMS]]|2k|C#|
 
 
 
