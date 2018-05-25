@@ -9,14 +9,14 @@ A brief overview of certain systems
 
 
 
-** Code and Collaboration 
+## Code and Collaboration 
 
- + https://chiselapp.com free fossil hosting
+ * https://chiselapp.com free fossil hosting
  * https://gogs.io host git 
  * [[https://gitea.io/][Gitea is a code hosting solution]] written in Go, a community managed fork of Gogs and published under the MIT license.
 
 
-** Notes on ponzu
+## Notes on ponzu
 
 On windows i entered `ponzu new cmsponzu` and received the error  `'ponzu' is not recognized as an internal or external command, operable program or batch file.`. 
 
