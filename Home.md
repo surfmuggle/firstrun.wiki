@@ -4,6 +4,15 @@ A place to post links to examples of and disussions about web and app.
 
 ## Entries from 2018
 
+### Build systems
+
+Found on this [reddit thread on bazel](https://www.reddit.com/r/programming/comments/94yoe1/bazel_is_the_worst_build_system_except_for_all/)
+
+ * A good explanation why the [build system has to handle the delta detection and parallelization](http://gittup.org/tup/build_system_rules_and_algorithms.pdf).
+ * This writeup on [build-systems](https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf) is quite interesting.
+
+
+
 ### CMS Links
 
  * [21 java based content management systems](https://dzone.com/articles/top-21-java-based-content)
