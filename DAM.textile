@@ -1,0 +1,10 @@
+h1. A short and basic list of DAM-Systems
+
+The following can give a start about the option regarding 
+
+"Pimcore":https://pimcore.com 
+
+"link to":hobix or via "hobic":hobix or else
+
+[hobix]http://hobix.com
+
