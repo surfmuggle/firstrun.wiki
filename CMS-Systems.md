@@ -28,3 +28,7 @@ On windows i entered `ponzu new cmsponzu` and received the error  `'ponzu' is no
  * make sure that your path variable also includes `%USERPROFILE%\go\bin\`  
  * cd to `%USERPROFILE%\go\src\cmsponzu`
  * run ponzu build
+
+### Snippets
+
+ * [test result github on travistravis ](https://travis-ci.org/github-tools/github/jobs/366694798)
