@@ -20,7 +20,7 @@ A brief overview of certain systems
 
 On windows i entered `ponzu new cmsponzu` and received the error  `'ponzu' is not recognized as an internal or external command, operable program or batch file.`. 
 
- This [issue-comment ...9613](https://github.com/ponzu-cms/ponzu/issues/117#issuecomment-293969613)  combined with the reply to look for the _binary in GOPATH/bin_ made it clear that i had to 
+ This [[https://github.com/ponzu-cms/ponzu/issues/117#issuecomment-293969613][issue-comment ...9613]]  combined with the reply to look for the _binary in GOPATH/bin_ made it clear that i had to 
 
  - execute the command `ponzu new cmsponzu` 
  - from inside `%USERPROFILE%\go\bin\` where ponzu.exe is located.  
@@ -31,4 +31,4 @@ On windows i entered `ponzu new cmsponzu` and received the error  `'ponzu' is no
 
 *** Snippets
 
- - [test result from github on travis](https://travis-ci.org/github-tools/github/jobs/366694798)
+ - [[https://travis-ci.org/github-tools/github/jobs/366694798][test result from github on travis]]
