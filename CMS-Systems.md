@@ -31,4 +31,4 @@ On windows i entered `ponzu new cmsponzu` and received the error  `'ponzu' is no
 
 ### Snippets
 
- * [test result github on travistravis ](https://travis-ci.org/github-tools/github/jobs/366694798)
+ * [test result from github on travis](https://travis-ci.org/github-tools/github/jobs/366694798)
