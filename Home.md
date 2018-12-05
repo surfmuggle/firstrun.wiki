@@ -52,7 +52,7 @@ For a good UX using an API you have 3 ingredients: the api, the tooling and the 
 * [Bootstrap dropdown as splitbutton and form tag inside menu](http://jsfiddle.net/EtEPJ/6/)
 * [Adding and removing a textarea on click - not 100% working](http://jsfiddle.net/bSNbq/8/show/) you have to click two times on the second last paragraph.
 
-##Links
+## Links
 * [iwantaneff.in has lots of nice plugins and demos](http://iwantaneff.in/repo/)
 * [Using Combobox from Telerik Kendo and custom template](http://jsfiddle.net/nDS3S/16/)
 * [Chosen is a JavaScript plugin that makes long, unwieldy select boxes much more user-friendly](http://harvesthq.github.com/chosen/)
