@@ -1,9 +1,9 @@
 
-## JS Stuf to watch
+### JS stuff to watch
 
  * [React Demo Render Database calls](https://www.youtube.com/watch?v=z5e7kWSHWTg)
 
-
+## Knockout
 
 The following examples are based on the excellent [blog entries at knockmeout.net](http://www.knockmeout.net/2011/08/all-of-knockoutjscom-live-samples-in.html) from Ryan Niemeyer.  
 
